@@ -26,33 +26,22 @@ export const FAQData: IFAQItem[] = [
     As aulas são ao vivo ou gravadas?
     São todas gravadas. Você estuda no seu ritmo, quando e onde quiser.
 Por quanto tempo terei acesso ao curso?
-    • Plano mensal: acesso enquanto a assinatura estiver ativa. • Plano anual: acesso por 12 meses. n
-    Importante: o plano anual não é vitalício. Após os 12 meses, é necessário renovar para continuar
-    acessando.
+    No plano mensal, você tem acesso enquanto a assinatura estiver ativa.
 Tem plano vitalício?
-    Não. Os planos disponíveis são mensal e anual, ambos com acesso limitado ao tempo contratado.`,
+    Não. O acesso está disponível enquanto a assinatura mensal estiver ativa.`,
   },
   {
-    question: "PLANOS E VALORES",
-    answer:
-    `Quais são os planos disponíveis?
-     • Mensal: R$69,90/mês, renovação automática, sem fidelidade.
-     • Anual: R$997 à vista (ou parcelado com juros no cartão), com 12 meses de acesso.
-O que está incluído no plano anual?
-Além do conteúdo completo, você tem: • Encontros ao vivo quinzenais • Grupo com professor
-para dúvidas • Certificado digital • Sorteios exclusivos • Avaliações para acompanhar seu
-progresso`,
-     
+    question: "PLANO E VALOR",
+    answer: `Qual é o plano disponível?
+    Mensal: R$69,00/mês, renovação automática, sem fidelidade.
+O que está incluído no plano mensal?
+    Todos os cursos disponíveis, materiais complementares, acesso online e imediato,
+    módulos novos a cada 3 meses e grupo no WhatsApp para informações.`,
   },
   {
     question: "CERTIFICADO",
-    answer:
-    ` O curso oferece certificado?
-    Sim, mas o certificado digital está disponível exclusivamente para alunos do plano anual. Ele é
-    emitido ao final do curso e informa a carga horária estudada.
-O certificado é reconhecido pelo MEC?
-    Não. A EBT é um curso livre, sem vínculo com o MEC. O certificado comprova a carga horária
-    estudada e o desenvolvimento pessoal.`,
+    answer: `O plano mensal oferece certificado?
+    O plano mensal não inclui certificado digital.`,
   },
   {
     question: "ACESSO E SUPORTE",

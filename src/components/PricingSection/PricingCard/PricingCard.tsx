@@ -14,7 +14,7 @@ export const PricingCard = ({ plan }: IPricingCardProps) => {
   return (
     <Box
       sx={{
-        backgroundColor: plan.isRecomended ? "primary.main" : "#8f8f8f",
+        backgroundColor: "primary.main",
         p: 2,
         pt: 3,
         borderRadius: 4,
@@ -24,33 +24,6 @@ export const PricingCard = ({ plan }: IPricingCardProps) => {
         mt: 2,
       }}
     >
-      {plan.isRecomended && !plan.hideRecomendedBadge && (
-        <Box
-          sx={{
-            position: "absolute",
-            top: 0,
-            left: "50%",
-            zIndex: 999,
-            overflow: "visible",
-            transform: "translate(-50%, -50%)",
-            backgroundColor: "success.main",
-            px: 1,
-            py: 0.5,
-            borderRadius: 1,
-          }}
-        >
-          <Typography
-            lineHeight={1}
-            fontSize={12}
-            letterSpacing={2}
-            textTransform="uppercase"
-            fontWeight="bold"
-          >
-            Recomendado
-          </Typography>
-        </Box>
-      )}
-
       <Stack gap={4} sx={{ height: "100%" }}>
         <Typography
           textTransform="uppercase"
@@ -100,32 +73,18 @@ export const PricingCard = ({ plan }: IPricingCardProps) => {
             </Typography>
           )}
 
-          {plan.isRecomended ? (
-            <Button
-              id="hotmart-anual"
-              variant="contained"
-              color="success"
-              fullWidth
-              LinkComponent="a"
-              href={plan.link}
-              target="_blank"
-            >
-              {plan.buttonText}
-            </Button>
-          ) : (
-            <Button
-              id="hotmart-mensal"
-              variant="contained"
-              color="inherit"
-              fullWidth
-              sx={{ color: "primary.main" }}
-              LinkComponent="a"
-              href={plan.link}
-              target="_blank"
-            >
-              {plan.buttonText}
-            </Button>
-          )}
+          <Button
+            id="hotmart-mensal"
+            variant="contained"
+            color="inherit"
+            fullWidth
+            sx={{ color: "primary.main" }}
+            LinkComponent="a"
+            href={plan.link}
+            target="_blank"
+          >
+            {plan.buttonText}
+          </Button>
         </Stack>
       </Stack>
     </Box>

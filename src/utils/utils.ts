@@ -50,54 +50,5 @@ export type TPeriod = "launch" | "normal";
 
 export const PERIOD: TPeriod = "launch";
 
-export const getYearlyPlanLink = (period: TPeriod): string => {
-  const hotmartLink = "https://pay.hotmart.com/H96047264Q?checkoutMode=10&bid=1778790892815";
-
-  const whatsappGroupLink = "https://chat.whatsapp.com/DloqhI82ufO2WILLcsuO40";
-
-  switch (period) {
-    case "launch":
-      return hotmartLink;
-
-    case "normal":
-      return whatsappGroupLink;
-
-    default:
-      return whatsappGroupLink;
-  }
-};
-
-export const getYearlyPlanButtonText = (period: TPeriod): string => {
-  const launchText = "ESTUDE CONOSCO";
-  const normalText = "Entrar na lista de espera"; //"GARANTIR PREÇO ESPECIAL";
-
-  switch (period) {
-    case "launch":
-      return launchText;
-
-    case "normal":
-      return normalText;
-
-    default:
-      return normalText;
-  }
-};
-
-export const getYearlyPlanButtonSubtitle = (period: TPeriod): string => {
-  const launchText = ``;
-  const normalText = "Garantir R$299 de desconto"; //`Entre na lista de espera e<br/><strong>garanta o preço especial!</strong>`;
-
-  switch (period) {
-    case "launch":
-      return launchText;
-
-    case "normal":
-      return normalText;
-
-    default:
-      return normalText;
-  }
-};
-
 export const hotmartMonthlyLink =
   "https://pay.hotmart.com/B75481811D?checkoutMode=10&bid=1765800609639";

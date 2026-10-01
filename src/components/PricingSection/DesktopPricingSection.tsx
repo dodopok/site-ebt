@@ -1,8 +1,6 @@
 import { Box, Container, Stack, Typography } from "@mui/material";
-import { Carousel } from "../Carousel/Carousel";
 import { plansData } from "./PricingSection";
 import { PricingCard } from "./PricingCard/PricingCard";
-import { MobileSatisfactionCard } from "../SatisfactionCard/MobileSatisfactionCard";
 import { AccessCard } from "../AccessCard/AccessCard";
 import { Animate } from "../Animate";
 import { DesktopSatisfactionCard } from "../SatisfactionCard/DesktopSatisfactionCard";
@@ -16,13 +14,13 @@ export const DesktopPricingSection = (props: IDesktopPricingSectionProps) => {
         <Container maxWidth="md">
           <Stack gap={10}>
             <Typography variant="h2" color="white" textAlign="center">
-              Planos
+              Plano mensal
             </Typography>
 
-            <Stack direction="row" gap={4}>
-              {plansData.map((plan, index) => {
+            <Stack direction="row" justifyContent="center">
+              {plansData.map((plan) => {
                 return (
-                  <Box key={plan.name} sx={{ flex: "1 1 100%" }}>
+                  <Box key={plan.name} sx={{ width: "100%", maxWidth: "26rem" }}>
                     <Animate
                       initial={{ opacity: 0 }}
                       whileInView={{ opacity: 1 }}
